@@ -1,0 +1,11 @@
+{
+  "node": true,
+  "markdown": true,
+  "experimental": { "motion": true },
+  "site": "https://nachtlijn.example",
+  "trailingSlash": "always",
+  "redirects": [
+    { "from": "/line-up", "to": "/", "status": 301 },
+    { "from": "/bereikbaarheid", "to": "/praktisch/", "status": 302 }
+  ]
+}

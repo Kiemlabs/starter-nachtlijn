@@ -1,0 +1,16 @@
+<Shell data-bind-meta="meta">
+  <article class="wrap detail">
+    <div>
+      <a class="back" href="/#programma">← Programma</a>
+      <p class="mono date"><i></i>{{ act.time }} – {{ act.end }} <span>/</span> {{ act.room }}</p>
+      <h1>{{ act.name }}</h1>
+      <p class="tag">{{ act.genre }}</p>
+      <p class="bio">{{ act.bio }}</p>
+      <a href="/nachtpas/" class="cta green">Maak je nachtpas <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span></a>
+    </div>
+    <img data-bind-src="act.art" width="840" height="720" alt="">
+  </article>
+  <div class="paper">
+    <a class="wrap next" data-bind-href="next.url"><span class="mono">Volgende act</span><strong>{{ next.name }} <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></strong></a>
+  </div>
+</Shell>

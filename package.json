@@ -1,0 +1,23 @@
+{
+  "name": "starter-nachtlijn",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "art": "node scripts/art.mjs",
+    "dev": "kiem dev",
+    "check": "kiem check",
+    "build": "kiem build",
+    "preview": "kiem preview",
+    "start": "node scripts/start.mjs",
+    "test": "npm run build && node tests/journeys.mjs",
+    "kiem": "kiem"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

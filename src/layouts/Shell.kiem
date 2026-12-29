@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.meta.title }}</title>
+    <meta name="description" data-bind-content="props.meta.description">
+    <meta data-if="props.meta.privatePage" name="robots" content="noindex">
+    <link rel="canonical" data-bind-href="props.meta.canonical">
+    <meta property="og:url" data-bind-content="props.meta.canonical">
+    <meta property="og:title" data-bind-content="props.meta.title">
+    <meta property="og:description" data-bind-content="props.meta.description">
+    <meta property="og:type" content="website">
+    <meta property="og:image" data-bind-content="props.meta.image">
+    <meta name="theme-color" content="#10110f">
+    <link rel="icon" href="/img/star.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#inhoud">Naar de inhoud</a>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="/"><img src="/img/star.svg" alt="" width="34" height="34">Nachtlijn</a>
+        <nav aria-label="Hoofdnavigatie">
+          <a href="/#programma">Programma</a>
+          <a href="/praktisch/">Praktisch</a>
+        </nav>
+        <a href="/nachtpas/" class="cta green">Nachtpas <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span></a>
+      </div>
+    </header>
+    <main id="inhoud"><slot /></main>
+    <footer>
+      <div class="wrap">
+        <a class="logo" href="/"><img src="/img/star.svg" alt="" width="27" height="27">Nachtlijn</a>
+        <span>Fictief festival · Demo met Kiem</span>
+        <a href="#inhoud">Naar boven ↑</a>
+      </div>
+    </footer>
+    <slot name="scripts" />
+  </body>
+</html>

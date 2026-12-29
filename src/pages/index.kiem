@@ -1,0 +1,38 @@
+<Shell data-bind-meta="meta">
+  <section class="wrap hero" aria-label="Nachtlijn Gent">
+    <div class="lead">
+      <div class="mono date"><i></i> Za 17 apr 2027 <span>/</span> Gent, BE</div>
+      <h1 class="word" aria-label="Nachtlijn"><span>NACHT</span><span>LIJN<img src="/img/star.svg" width="128" height="128" alt=""></span></h1>
+      <p>Zes acts. Twee zalen. Eén nacht aan het water.</p>
+      <a class="cta ghost" href="#programma">Bekijk programma <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="sculpt">
+      <img src="/img/wave-0.svg" width="840" height="720" alt="Lichtgroene lijnen die als een geluidsgolf in een knoop draaien">
+      <figcaption class="mono">Fig. 01 &nbsp; / &nbsp; Signaallus</figcaption>
+    </figure>
+  </section>
+  <section id="programma" class="paper">
+    <div class="wrap schedule">
+      <div class="tools">
+        <h2>Programma</h2>
+        <div class="filters" role="group" aria-label="Filter programma" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Alles</button>
+          <button type="button" data-filter="Hal" aria-pressed="false">Hal</button>
+          <button type="button" data-filter="Dok" aria-pressed="false">Dok</button>
+          <button type="button" data-filter="saved" aria-pressed="false">Mijn nacht <span id="amount">0</span></button>
+        </div>
+      </div>
+      <p class="sr" id="status" role="status"></p>
+      <ol class="lineup">
+        <ProgramRow data-each="act of acts" data-bind-item="act" />
+      </ol>
+      <div id="empty" hidden><h3>Je nacht is nog leeg.</h3><p>Bewaar je favoriete sets met het bladwijzericoon.</p><button type="button" id="reset">Bekijk alle sets</button></div>
+      <p id="storage" hidden>Bewaren op dit toestel lukt niet. Je selectie blijft zichtbaar tot je deze pagina verlaat.</p>
+    </div>
+  </section>
+  <section class="wrap closing">
+    <div data-scroll="fade-up"><p class="mono">17.04.27 &nbsp; / &nbsp; Oude Dokken</p><h2>Wanneer kom je?</h2></div>
+    <a class="cta green" href="/nachtpas/">Maak je nachtpas <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span></a>
+  </section>
+  <template slot="scripts"><script type="module" src="/programma.js"></script></template>
+</Shell>

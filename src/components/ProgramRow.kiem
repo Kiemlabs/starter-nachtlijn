@@ -1,0 +1,13 @@
+<li class="set" data-bind-data-room="props.item.room" data-bind-data-slug="props.item.slug">
+  <a class="performance" data-bind-href="props.item.url">
+    <span class="time">{{ props.item.time }}</span>
+    <img data-bind-src="props.item.art" width="92" height="70" loading="lazy" alt="">
+    <strong>{{ props.item.name }}</strong>
+    <span class="genre">{{ props.item.genre }}</span>
+    <span class="room">{{ props.item.room }}</span>
+    <span class="arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span>
+  </a>
+  <button type="button" class="bookmark" data-bind-aria-label="props.item.save" aria-pressed="false" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" width="23" height="23"><path d="M6 3H18V21L12 16L6 21Z" stroke-linejoin="round"/></svg>
+  </button>
+</li>
