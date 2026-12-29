@@ -1,6 +1,6 @@
 # Nachtlijn
 
-A [Kiem](https://kiem.build/) starter for a fictional electronic music festival in Ghent. The site is in Dutch. Visitors can filter six sets by venue, save a shortlist in their browser and print a demo pass for up to four people. The schedule remains readable without JavaScript. The form needs no account or payment, and the server stores no reservations.
+A [Kiem](https://kiem.build/) starter for a fictional electronic music festival in Ghent. Visitors can filter six sets by room, save a shortlist in their browser and print a demo pass for up to four people. The schedule remains readable without JavaScript. The form needs no account or payment, and the server stores no reservations.
 
 ![Nachtlijn festival schedule with a lime line illustration on black](preview.webp)
 
@@ -15,19 +15,19 @@ npm ci
 npm run dev
 ```
 
-Open the URL printed by Kiem. Under **Programma**, select **Dok**, save a set with the bookmark button and choose **Mijn nacht**. Open **Nachtpas**, pick an artist and a group size, then submit. Use your browser's print menu to save the resulting pass as a PDF.
+Open the URL printed by Kiem. Under **Schedule**, select **Dock**, save a set with the bookmark button and choose **My night**. Open **Night pass**, pick an artist and a group size, then submit. Use your browser's print menu to save the resulting pass as a PDF.
 
 ## Explore the routes
 
 | Route | What to look for |
 | --- | --- |
-| `/` | The schedule uses a shared row component, a venue filter and local bookmarks. |
-| `/artiest/nela/` | `paths()` generates six artist pages at build time with no browser JavaScript. |
-| `/praktisch/` | A static page renders Markdown from `src/content/info.md`. |
-| `/nachtpas/` | A static form supports a native POST action. Invalid input returns 422. |
-| `/pas/?start=nela&aantal=2` | A valid submission redirects here with 303. Node renders the printable pass on request. |
-| `/api/programma/` | GET returns the schedule as JSON in Brussels local time, including sets after midnight. |
-| `/line-up` and `/bereikbaarheid` | A permanent redirect to the homepage and a temporary redirect to practical information. |
+| `/` | The schedule uses a shared row component, a room filter and local bookmarks. |
+| `/artist/nela/` | `paths()` generates six artist pages at build time with no browser JavaScript. |
+| `/info/` | A static page renders Markdown from `src/content/info.md`. |
+| `/night-pass/` | A static form supports a native POST action. Invalid input returns 422. |
+| `/pass/?start=nela&count=2` | A valid submission redirects here with 303. Node renders the printable pass on request. |
+| `/api/schedule/` | GET returns the schedule as JSON in Brussels local time, including sets after midnight. |
+| `/line-up` and `/directions` | A permanent redirect to the homepage and a temporary redirect to festival information. |
 
 ## Check the build
 
@@ -47,7 +47,7 @@ The clone instructions above use the checked-in lockfile. With a version of `cre
 
 ## Make it yours
 
-- Change the lineup in `src/festival.ts`. If you change dates or move a set across midnight, update `src/pages/api/programma.ts` and the expectations in `tests/journeys.mjs`.
+- Change the lineup in `src/festival.ts`. If you change dates or move a set across midnight, update `src/pages/api/schedule.ts` and the expectations in `tests/journeys.mjs`.
 - Edit `src/layouts/Shell.kiem` and `public/style.css` for the shared layout. The SVG artwork is included. To redraw it, edit the palette or curves in `scripts/art.mjs` and run `node scripts/art.mjs`.
 - Replace `https://nachtlijn.example` in `kiem.config.json` and `src/festival.ts` before publishing. The API, form action, printable pass and redirects require the Node server. Run `node dist/server.mjs` with the full `dist/` directory and set `KIEM_ORIGIN` to your public origin.
 

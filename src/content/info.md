@@ -1,15 +1,15 @@
-## Naar het terrein
+## Getting here
 
-Volg het water vanaf station Gent-Dampoort richting de Oude Dokken. Aan de kade herken je de ingang aan het groene licht. De fietsenstalling ligt links van de ingang.
+From Gent-Dampoort station, follow the waterfront towards the Oude Dokken. Look for the green light on the quay. You’ll find bike parking to the left of the entrance.
 
-## Twee zalen, één ingang
+## Two rooms, one entrance
 
-De **Hal** ligt rechtdoor, het **Dok** vind je rechts achter de vestiaire. Beide zalen en de aangepaste toiletten zijn bereikbaar zonder trappen. Vraag aan de infobalie naar het rustige terras of een zitplaats.
+The **Hall** is straight ahead. Turn right just past the cloakroom for the **Dock**. Both rooms and the accessible toilets have step-free access. Ask at the info desk if you need a seat or directions to the quiet terrace.
 
-## Tijdens de nacht
+## On the night
 
-De deuren gaan om **20.30 uur** open. Er zijn gratis oordoppen aan de balie en je kan je drinkfles bijvullen naast de bar. De laatste set eindigt zondag om **03.00 uur**.
+Doors open at **20:30**. Pick up free earplugs at the info desk and refill your water bottle next to the bar. The last set ends at **03:00 on Sunday**.
 
-## Je nachtpas
+## Your night pass
 
-Kies je eerste act en het aantal personen. Je kan de pas afdrukken of als pdf bewaren. Dit festival is fictief. De pas is een demo en geeft nergens toegang.
+Choose your first set and tell us how many people are coming. You can print your pass or save it as a PDF. Nachtlijn is a fictional festival and the demo pass won’t get you into a real event.

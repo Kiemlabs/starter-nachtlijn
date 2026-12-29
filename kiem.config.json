@@ -6,6 +6,6 @@
   "trailingSlash": "always",
   "redirects": [
     { "from": "/line-up", "to": "/", "status": 301 },
-    { "from": "/bereikbaarheid", "to": "/praktisch/", "status": 302 }
+    { "from": "/directions", "to": "/info/", "status": 302 }
   ]
 }

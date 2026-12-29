@@ -1,0 +1,24 @@
+<Shell data-bind-meta="meta">
+  <section class="wrap purchase">
+    <div>
+      <div class="mono date"><i></i> Nachtlijn <span>/</span> 17.04.27</div>
+      <h1>Night pass</h1>
+      <p class="bio">Who do you want to see first? Pick a set and create a printable pass for your group.</p>
+      <p class="note">Fictional festival · Free demo · No sign-up needed</p>
+    </div>
+    <form class="card" method="post" action="/night-pass/" data-state='{"count":1}'>
+      <label for="start">My first set</label>
+      <select id="start" name="start" required>
+        <option data-each="act of acts" data-bind-value="act.slug">{{ act.label }}</option>
+      </select>
+      <label for="count">Group size</label>
+      <div class="stepper">
+        <button type="button" data-on-click="count--" data-show="count > 1" aria-label="Remove one person">−</button>
+        <input id="count" type="number" min="1" max="4" name="count" value="1" data-model="count" required>
+        <button type="button" data-on-click="count++" data-show="count < 4" aria-label="Add one person">+</button>
+      </div>
+      <p class="hint">1 to 4 people. <span data-show="count > 1">One pass covers the whole group.</span></p>
+      <button class="cta black" type="submit">Create night pass <span aria-hidden="true">→</span></button>
+    </form>
+  </section>
+</Shell>

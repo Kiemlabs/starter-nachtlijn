@@ -1,38 +1,38 @@
 <Shell data-bind-meta="meta">
-  <section class="wrap hero" aria-label="Nachtlijn Gent">
+  <section class="wrap hero" aria-label="Nachtlijn Ghent">
     <div class="lead">
-      <div class="mono date"><i></i> Za 17 apr 2027 <span>/</span> Gent, BE</div>
+      <div class="mono date"><i></i> Sat 17 Apr 2027 <span>/</span> Ghent, BE</div>
       <h1 class="word" aria-label="Nachtlijn"><span>NACHT</span><span>LIJN<img src="/img/star.svg" width="128" height="128" alt=""></span></h1>
-      <p>Zes acts. Twee zalen. Eén nacht aan het water.</p>
-      <a class="cta ghost" href="#programma">Bekijk programma <span aria-hidden="true">↓</span></a>
+      <p>Six acts. Two rooms. One night by the water.</p>
+      <a class="cta ghost" href="#schedule">View schedule <span aria-hidden="true">↓</span></a>
     </div>
     <figure class="sculpt">
-      <img src="/img/wave-0.svg" width="840" height="720" alt="Lichtgroene lijnen die als een geluidsgolf in een knoop draaien">
-      <figcaption class="mono">Fig. 01 &nbsp; / &nbsp; Signaallus</figcaption>
+      <img src="/img/wave-0.svg" width="840" height="720" alt="Lime green lines twist into a knotted sound wave">
+      <figcaption class="mono">Fig. 01 &nbsp; / &nbsp; Signal loop</figcaption>
     </figure>
   </section>
-  <section id="programma" class="paper">
+  <section id="schedule" class="paper">
     <div class="wrap schedule">
       <div class="tools">
-        <h2>Programma</h2>
-        <div class="filters" role="group" aria-label="Filter programma" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">Alles</button>
-          <button type="button" data-filter="Hal" aria-pressed="false">Hal</button>
-          <button type="button" data-filter="Dok" aria-pressed="false">Dok</button>
-          <button type="button" data-filter="saved" aria-pressed="false">Mijn nacht <span id="amount">0</span></button>
+        <h2>Schedule</h2>
+        <div class="filters" role="group" aria-label="Filter schedule" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="Hall" aria-pressed="false">Hall</button>
+          <button type="button" data-filter="Dock" aria-pressed="false">Dock</button>
+          <button type="button" data-filter="saved" aria-pressed="false">My night <span id="amount">0</span></button>
         </div>
       </div>
       <p class="sr" id="status" role="status"></p>
       <ol class="lineup">
         <ProgramRow data-each="act of acts" data-bind-item="act" />
       </ol>
-      <div id="empty" hidden><h3>Je nacht is nog leeg.</h3><p>Bewaar je favoriete sets met het bladwijzericoon.</p><button type="button" id="reset">Bekijk alle sets</button></div>
-      <p id="storage" hidden>Bewaren op dit toestel lukt niet. Je selectie blijft zichtbaar tot je deze pagina verlaat.</p>
+      <div id="empty" hidden><h3>No sets saved yet</h3><p>Use the bookmark button next to a set to save it here.</p><button type="button" id="reset">Show all sets</button></div>
+      <p id="storage" hidden>This device can’t save your picks. They’ll stay here until you leave the page.</p>
     </div>
   </section>
   <section class="wrap closing">
-    <div data-scroll="fade-up"><p class="mono">17.04.27 &nbsp; / &nbsp; Oude Dokken</p><h2>Wanneer kom je?</h2></div>
-    <a class="cta green" href="/nachtpas/">Maak je nachtpas <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span></a>
+    <div data-scroll="fade-up"><p class="mono">17.04.27 &nbsp; / &nbsp; Oude Dokken</p><h2>Who’s first on your list?</h2></div>
+    <a class="cta green" href="/night-pass/">Create your night pass <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span></a>
   </section>
-  <template slot="scripts"><script type="module" src="/programma.js"></script></template>
+  <template slot="scripts"><script type="module" src="/schedule.js"></script></template>
 </Shell>

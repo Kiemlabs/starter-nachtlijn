@@ -30,7 +30,7 @@ function draw(message = '') {
   }
   find('#amount').textContent = saved.size
   find('#empty').hidden = total > 0
-  find('#status').textContent = message || (total === 1 ? '1 set' : total + ' sets') + ' zichtbaar.'
+  find('#status').textContent = message || (total === 1 ? '1 set' : total + ' sets') + ' shown.'
 }
 for (const button of buttons)
   button.addEventListener('click', () => {
@@ -47,7 +47,7 @@ for (const row of rows)
     } catch {
       find('#storage').hidden = false
     }
-    draw(row.querySelector('strong').textContent + (wasSaved ? ' verwijderd.' : ' bewaard.'))
+    draw(row.querySelector('strong').textContent + (wasSaved ? ' removed from My night.' : ' saved to My night.'))
     if (row.hidden) (find('.set:not([hidden]) button') || find('#reset')).focus()
   })
 find('#reset').addEventListener('click', () => {

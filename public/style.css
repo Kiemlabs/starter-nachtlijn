@@ -386,7 +386,7 @@ h2,
   height: 10px;
   border-radius: 50%;
 }
-[data-room='Dok'] .room:before {
+[data-room='Dock'] .room:before {
   background: #ff7444;
   border-radius: 0;
 }

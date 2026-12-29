@@ -1,0 +1,20 @@
+<Shell data-bind-meta="meta">
+  <div class="wrap purchase">
+    <section>
+      <div class="mono date"><i></i> Ready for the night</div>
+      <h1>Your pass</h1>
+      <p class="bio">Use your browser’s print menu to print your pass or save it as a PDF.</p>
+      <a class="cta ghost" href="/night-pass/">Edit pass <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13 13 3M3 3h10v10"></path></svg></span></a>
+    </section>
+    <article class="ticket">
+      <div class="mono">Nachtlijn &nbsp; / &nbsp; Ghent &nbsp; / &nbsp; 17–18 Apr 2027</div>
+      <img data-bind-src="act.art" width="840" height="720" alt="">
+      <div class="stub">
+        <p>Your first set</p>
+        <h2>{{ act.name }}</h2>
+        <strong>{{ act.time }} · {{ act.room }} · {{ count }} {{ people }}</strong>
+        <p class="mono">Demo · Not valid for entry</p>
+      </div>
+    </article>
+  </div>
+</Shell>

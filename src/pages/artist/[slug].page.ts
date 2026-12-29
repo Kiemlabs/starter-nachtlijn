@@ -5,7 +5,7 @@ export function paths() {
 }
 export function load({ params }: LoadContext) {
   const i = acts.findIndex((act) => act.slug === params.slug)
-  if (i < 0) throw Error('Onbekende act')
+  if (i < 0) throw Error('Unknown act')
   const act = acts[i]
   return {
     act,

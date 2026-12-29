@@ -4,8 +4,8 @@ export function load() {
     acts,
     meta: meta(
       '/',
-      'Elektronisch muziekfestival · 17 april 2027',
-      'Ontdek zes elektronische acts in twee zalen aan het water in Gent. Bewaar je favorieten en maak je eigen nachtpas voor zaterdag 17 april.',
+      'Electronic music festival · 17 April 2027',
+      'Catch six electronic acts across two rooms on the Ghent waterfront. Save your favourite sets and create a night pass for Saturday 17 April.',
     ),
   }
 }

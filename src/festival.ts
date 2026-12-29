@@ -4,54 +4,54 @@ const sets = [
     'Nela',
     '21:00',
     '22:00',
-    'Hal',
+    'Hall',
     'Ambient · live',
-    'Onder de eerste lage tonen hoor je het water tegen de kade. Nela nam die klanken hier op en weeft er met een bandrecorder en twee synthesizers een openingsset van.',
+    'Listen beneath the first bass notes for water lapping against the quay. Nela recorded it right here and builds the opening set around those sounds with a tape recorder and two synths.',
   ],
   [
     'koraal',
     'Koraal',
     '22:00',
     '23:00',
-    'Dok',
+    'Dock',
     'Leftfield house',
-    'Een baslijn uit een oude drummachine, stemmen van een rommelmarktplaat en veel ruimte tussen de kicks. Het Gentse duo zet de kleine zaal in beweging.',
+    'A bassline from an old drum machine, voices from a flea market record and plenty of space between the kicks. This Ghent duo gets the smaller room moving.',
   ],
   [
     'vesper',
     'Vesper FM',
     '23:00',
     '00:00',
-    'Hal',
+    'Hall',
     'Electro · live',
-    'Vesper FM speelt met een tafel vol kabels en een kleine radio. Flarden van lokale zenders verdwijnen en duiken weer op in een set vol gebroken ritmes.',
+    'Vesper FM plays with a table full of cables and a pocket radio. Snatches of local broadcasts fade in and out between broken beats.',
   ],
   [
     'lome',
     'Lome',
     '00:00',
     '01:00',
-    'Dok',
+    'Dock',
     'Breakbeat',
-    'Lome heeft een voorliefde voor de B-kant. Verwacht een uur zeldzame breaks, diepe bassen en af en toe een compleet onverwachte pianoriff.',
+    'Lome has a soft spot for B-sides. Expect an hour of rare breaks, deep bass and the occasional piano riff that comes out of nowhere.',
   ],
   [
     'fase',
     'Fase Vier',
     '01:00',
     '02:00',
-    'Hal',
+    'Hall',
     'Dub techno · live',
-    'Vier sporen lopen op hun eigen tempo uit elkaar. Telkens wanneer ze elkaar terugvinden, zet Fase Vier de galm van de grote hal mee aan het werk.',
+    'Four tracks drift apart, each at its own pace. Every time they fall back into sync, Fase Vier lets the sound ring out through the Hall.',
   ],
   [
     'silo',
     'Silo Nova',
     '02:00',
     '03:00',
-    'Dok',
+    'Dock',
     'Progressive house',
-    'Silo Nova sluit af met lange overgangen en een handvol eigen edits. De laatste plaat is elk jaar dezelfde. Welke dat is, hoor je om vijf voor drie.',
+    'Silo Nova closes the night with long blends and a handful of original edits. The last record is the same every year. Stick around until 02:55 to find out what it is.',
   ],
 ]
 export const acts = sets.map(([slug, name, time, end, room, genre, bio], i) => ({
@@ -63,9 +63,9 @@ export const acts = sets.map(([slug, name, time, end, room, genre, bio], i) => (
   genre,
   bio,
   art: `/img/wave-${i + 1}.svg`,
-  url: `/artiest/${slug}/`,
+  url: `/artist/${slug}/`,
   label: `${time} · ${name}`,
-  save: `${name} bewaren`,
+  save: `Save ${name}`,
 }))
 export function meta(
   path: string,
@@ -76,7 +76,7 @@ export function meta(
 ) {
   const base = 'https://nachtlijn.example'
   return {
-    title: title + ' — Nachtlijn Gent',
+    title: title + ' — Nachtlijn Ghent',
     description,
     canonical: base + path,
     image: base + art,
@@ -85,7 +85,7 @@ export function meta(
 }
 export function readPass(params: URLSearchParams | FormData) {
   const [start, ...extraStarts] = params.getAll('start')
-  const [count, ...extraCounts] = params.getAll('aantal')
+  const [count, ...extraCounts] = params.getAll('count')
   const act = acts.find((a) => a.slug === start)
   if (
     extraStarts.length ||
@@ -95,5 +95,5 @@ export function readPass(params: URLSearchParams | FormData) {
     !/^[1-4]$/.test(count)
   )
     return null
-  return { act, count, people: count === '1' ? 'persoon' : 'personen' }
+  return { act, count, people: count === '1' ? 'person' : 'people' }
 }

@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="nl">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>Spoor bijster — Nachtlijn</title>
+    <title>Off the map — Nachtlijn</title>
     <link rel="stylesheet" href="/style.css">
   </head>
-  <body><main class="wrap title"><p class="mono date"><i></i> 404</p><h1>Spoor bijster</h1><p>Deze pagina staat niet op het programma.</p><a class="cta green" href="/#programma">Alle acts →</a></main></body>
+  <body><main class="wrap title"><p class="mono date"><i></i> 404</p><h1>Off the map</h1><p>This page isn’t on the schedule.</p><a class="cta green" href="/#schedule">See all acts →</a></main></body>
 </html>
