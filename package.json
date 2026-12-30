@@ -18,8 +18,8 @@
     "kiem": "kiem"
   },
   "devDependencies": {
-    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.9",
-    "@kiemlabs/markdown": "0.0.1-alpha.9",
-    "@kiemlabs/node": "0.0.1-alpha.9"
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.10",
+    "@kiemlabs/markdown": "0.0.1-alpha.10",
+    "@kiemlabs/node": "0.0.1-alpha.10"
   }
 }
